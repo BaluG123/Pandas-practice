@@ -1,0 +1,2312 @@
+[
+  {
+    "level": 1,
+    "subject": "current-affairs",
+    "question": "What is the capital of India?",
+    "options": [
+      "Mumbai",
+      "Kolkata",
+      "Chennai",
+      "New Delhi"
+    ],
+    "correctAnswer": 3,
+    "explanation": "New Delhi is the capital of India, serving as the seat of the central government, including the Parliament, Supreme Court, and Rashtrapati Bhavan. It was designed by British architects Edwin Lutyens and Herbert Baker and became the capital in 1931, replacing Kolkata. For preparation, remember that while Delhi is often referred to, technically New Delhi is the capital territory within Delhi. Key static GK: Know capitals for all countries and Indian states for exams like UPSC, SSC.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 2,
+    "subject": "current-affairs",
+    "question": "What is the currency of India?",
+    "options": [
+      "Euro",
+      "Yen",
+      "Indian Rupee",
+      "Dollar"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Indian Rupee (INR) is the official currency, symbolized as ₹, issued by the Reserve Bank of India. It replaced the British Indian rupee after independence in 1947. Subdivided into 100 paise, though paise coins are rare now. For exams, note currencies of major countries: USD (USA), EUR (Eurozone), GBP (UK). Static GK tip: Memorize with symbols and ISO codes like INR for India.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 3,
+    "subject": "current-affairs",
+    "question": "Which national park is located in Assam and is famous for one-horned rhinoceros?",
+    "options": [
+      "Ranthambore National Park",
+      "Kaziranga National Park",
+      "Jim Corbett National Park",
+      "Sundarban National Park"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kaziranga National Park in Assam is a UNESCO World Heritage Site, known for the world's largest population of Indian one-horned rhinoceros. Established in 1905, it also hosts tigers, elephants, and diverse bird species. For preparation, India has 107 national parks as of 2025; Assam has 5 including Manas (tigers). Static GK: National parks protect biodiversity; differentiate from wildlife sanctuaries (less protection).",
+    "difficulty": "easy"
+  },
+  {
+    "level": 4,
+    "subject": "current-affairs",
+    "question": "What is the capital of France?",
+    "options": [
+      "Berlin",
+      "Madrid",
+      "Paris",
+      "London"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Paris is the capital of France, known for landmarks like Eiffel Tower, Louvre Museum, and as a global center for art, fashion, and cuisine. It's on the Seine River and hosts major events like Olympics. For exams, remember European capitals: London (UK), Berlin (Germany). Static GK: Capitals often tested with countries; note Paris was site of 2024 Olympics.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 5,
+    "subject": "current-affairs",
+    "question": "Which is the currency of Japan?",
+    "options": [
+      "Won",
+      "Yuan",
+      "Ringgit",
+      "Yen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The Japanese Yen (JPY) is the currency, one of the most traded globally. Introduced in 1871, symbolized as ¥, subdivided into 100 sen (though not used). For preparation, Asian currencies: Won (South Korea), Yuan (China). Static GK: Know exchange rates basics; Yen is a safe-haven currency in finance questions.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 6,
+    "subject": "current-affairs",
+    "question": "In which state is Jim Corbett National Park located?",
+    "options": [
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Uttarakhand",
+      "West Bengal"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Jim Corbett National Park in Uttarakhand is India's oldest, established in 1936 as Hailey National Park, renamed after hunter-turned-conservationist Jim Corbett. Famous for Bengal tigers, it's part of Project Tiger. For exams, Uttarakhand has 6 parks including Valley of Flowers. Static GK: First tiger reserve; know Project Tiger (launched 1973, 53 reserves now).",
+    "difficulty": "easy"
+  },
+  {
+    "level": 7,
+    "subject": "current-affairs",
+    "question": "What is the capital of Australia?",
+    "options": [
+      "Brisbane",
+      "Canberra",
+      "Sydney",
+      "Melbourne"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Canberra is the capital, chosen in 1908 as a compromise between Sydney and Melbourne. Designed by Walter Burley Griffin, it houses Parliament and High Court. For preparation, note common mistake: Sydney is largest city. Static GK: Oceania capitals; Australia has states with capitals like Sydney (NSW).",
+    "difficulty": "easy"
+  },
+  {
+    "level": 8,
+    "subject": "current-affairs",
+    "question": "Which wildlife sanctuary is known for Asiatic lions in India?",
+    "options": [
+      "Periyar National Park",
+      "Bandipur National Park",
+      "Gir National Park",
+      "Kaziranga National Park"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Gir National Park in Gujarat is the only habitat for Asiatic lions in the world. Established in 1965, it also has leopards, deer. For exams, Gujarat has 5 parks. Static GK: Differentiate parks (strict protection) vs sanctuaries (human activity allowed); Gir is both park and sanctuary.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 9,
+    "subject": "current-affairs",
+    "question": "What is the currency of the United Kingdom?",
+    "options": [
+      "Franc",
+      "Pound Sterling",
+      "Euro",
+      "Dollar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Pound Sterling (GBP) is the UK's currency, the oldest in use, symbolized as £. Subdivided into 100 pence. For preparation, UK not in Eurozone. Static GK: Know Brexit impact; Pound is key in forex questions.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 10,
+    "subject": "current-affairs",
+    "question": "Which national park is a UNESCO World Heritage Site in West Bengal famous for mangroves?",
+    "options": [
+      "Neora Valley National Park",
+      "Gorumara National Park",
+      "Sundarban National Park",
+      "Jaldapara National Park"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sundarban National Park in West Bengal is the largest mangrove forest, UNESCO site since 1987, home to Bengal tigers, saltwater crocodiles. For exams, West Bengal has 6 parks. Static GK: Largest tiger reserve; know biosphere reserves (Sundarbans is one).",
+    "difficulty": "easy"
+  },
+  {
+    "level": 11,
+    "subject": "current-affairs",
+    "question": "What is the capital of Brazil?",
+    "options": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Buenos Aires",
+      "Brasília"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Brasília is Brazil's capital since 1960, designed by Oscar Niemeyer, a planned city. Rio was previous capital. For preparation, South American capitals: Buenos Aires (Argentina). Static GK: BRICS member; Brasília hosts 2025 G20.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 12,
+    "subject": "current-affairs",
+    "question": "Which is the currency of China?",
+    "options": [
+      "Yen",
+      "Won",
+      "Renminbi (Yuan)",
+      "Ringgit"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Renminbi (RMB), unit Yuan (CNY), is China's currency, symbolized ¥. Managed by People's Bank of China. For exams, note offshore (CNH). Static GK: World's second-largest economy; Yuan internationalization.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 13,
+    "subject": "current-affairs",
+    "question": "In which state is Ranthambore National Park located?",
+    "options": [
+      "Gujarat",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Uttar Pradesh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ranthambore in Rajasthan is known for tigers, part of Project Tiger since 1973. Features ancient fort. Rajasthan has 5 parks. Static GK: Sawai Madhopur district; wildlife photography spot.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 14,
+    "subject": "current-affairs",
+    "question": "What is the capital of South Africa?",
+    "options": [
+      "Cape Town",
+      "Johannesburg",
+      "Pretoria (administrative)",
+      "Durban"
+    ],
+    "correctAnswer": 2,
+    "explanation": "South Africa has three capitals: Pretoria (administrative), Cape Town (legislative), Bloemfontein (judicial). Pretoria hosts executive. For exams, unique case. Static GK: BRICS; post-apartheid history.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 15,
+    "subject": "current-affairs",
+    "question": "Which national park in Kerala is famous for Nilgiri tahr?",
+    "options": [
+      "Silent Valley National Park",
+      "Anamudi Shola National Park",
+      "Eravikulam National Park",
+      "Periyar National Park"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Eravikulam in Kerala protects Nilgiri tahr, established 1978, UNESCO site Munnar hills. Kerala has 6 parks. Static GK: Western Ghats biodiversity hotspot.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 16,
+    "subject": "current-affairs",
+    "question": "What is the currency of Russia?",
+    "options": [
+      "Euro",
+      "Dollar",
+      "Ruble",
+      "Pound"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Russian Ruble (RUB), symbolized ₽, dates to 13th century. For preparation, BRICS currencies. Static GK: Sanctions impact; energy exporter.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 17,
+    "subject": "current-affairs",
+    "question": "Which is the newest national park in India as of 2025?",
+    "options": [
+      "Inderkilla National Park",
+      "Gandhi Sagar Wildlife Sanctuary",
+      "Rani Bagh National Park",
+      "Kishtwar National Park"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Gandhi Sagar in Madhya Pradesh is the 107th national park, notified 2025. Madhya Pradesh has 10 parks. Static GK: Tiger relocation site; know total parks (107).",
+    "difficulty": "hard"
+  },
+  {
+    "level": 18,
+    "subject": "current-affairs",
+    "question": "What is the capital of Canada?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Ottawa",
+      "Montreal"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ottawa is Canada's capital, on Ottawa River, Parliament Hill. Toronto is largest city. Static GK: G7 member; bilingual (English, French).",
+    "difficulty": "easy"
+  },
+  {
+    "level": 19,
+    "subject": "current-affairs",
+    "question": "Which wildlife sanctuary is in Andaman & Nicobar for marine life?",
+    "options": [
+      "Galathea Bay National Park",
+      "Mahatma Gandhi Marine National Park",
+      "Mount Harriet National Park",
+      "Saddle Peak National Park"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mahatma Gandhi Marine in Andamans protects coral reefs, turtles. Andamans have 9 parks. Static GK: Biodiversity islands; Nicobar pigeon endemic.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 20,
+    "subject": "current-affairs",
+    "question": "What is the currency of the European Union?",
+    "options": [
+      "Pound",
+      "Franc",
+      "Euro",
+      "Mark"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Euro (EUR) used by 20 EU countries, introduced 1999. Symbol €. Static GK: Eurozone; not all EU use it (e.g., UK Pound before Brexit).",
+    "difficulty": "easy"
+  },
+  {
+    "level": 21,
+    "subject": "current-affairs",
+    "question": "When is India's Independence Day celebrated?",
+    "options": [
+      "26 January",
+      "2 October",
+      "1 January",
+      "15 August"
+    ],
+    "correctAnswer": 3,
+    "explanation": "15 August 1947, India gained independence from British rule. Celebrated with flag hoisting, parades. For preparation, related to Partition; PM address from Red Fort. Know Republic Day (26 Jan 1950, Constitution).",
+    "difficulty": "easy"
+  },
+  {
+    "level": 22,
+    "subject": "current-affairs",
+    "question": "What important event happened on 8 August 1942 in India?",
+    "options": [
+      "Non-Cooperation Movement",
+      "Civil Disobedience Movement",
+      "Quit India Movement",
+      "Swadeshi Movement"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Quit India Movement launched by Gandhi at Bombay session of Congress, demanding end to British rule. 'Do or Die' slogan. Led to arrests, mass protests. For exams, part of freedom struggle; post-Cripps Mission failure.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 23,
+    "subject": "current-affairs",
+    "question": "When is National Handloom Day observed?",
+    "options": [
+      "20 August",
+      "7 August",
+      "15 August",
+      "9 August"
+    ],
+    "correctAnswer": 1,
+    "explanation": "7 August commemorates Swadeshi Movement launch 1905, promoting handlooms. Started 2015. For preparation, supports weavers; link to Khadi, Gandhi's symbol of self-reliance.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 24,
+    "subject": "current-affairs",
+    "question": "What is celebrated on 26 January in India?",
+    "options": [
+      "Independence Day",
+      "Gandhi Jayanti",
+      "Republic Day",
+      "Teachers' Day"
+    ],
+    "correctAnswer": 2,
+    "explanation": "26 January 1950, Constitution came into effect, making India republic. Parade in Delhi. For exams, Dr. Ambedkar drafted; Preamble key. Differs from Independence Day.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 25,
+    "subject": "current-affairs",
+    "question": "When is Hiroshima Day observed?",
+    "options": [
+      "9 August",
+      "15 August",
+      "23 August",
+      "6 August"
+    ],
+    "correctAnswer": 3,
+    "explanation": "6 August 1945, atomic bomb on Hiroshima, WWII. Promotes peace, anti-nuclear. Nagasaki 9 Aug. For preparation, WWII end; UN disarmament efforts.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 26,
+    "subject": "current-affairs",
+    "question": "What event occurred on 23 August 2025 in India?",
+    "options": [
+      "Independence Day",
+      "Friendship Day",
+      "National Space Day",
+      "World Humanitarian Day"
+    ],
+    "correctAnswer": 2,
+    "explanation": "23 August is National Space Day, commemorating Chandrayaan-3 landing 2023. PM Modi lauded youth, scientists. For exams, ISRO milestones: Mangalyaan, Gaganyaan planned.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 27,
+    "subject": "current-affairs",
+    "question": "When is International Youth Day?",
+    "options": [
+      "29 August",
+      "12 August",
+      "10 August",
+      "19 August"
+    ],
+    "correctAnswer": 1,
+    "explanation": "12 August, UN designated 1999, focuses on youth issues. Theme 2025: youth digital pathways. For preparation, links to SDGs; India youth policy.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 28,
+    "subject": "current-affairs",
+    "question": "What is the significance of 2 October in India?",
+    "options": [
+      "Republic Day",
+      "Children's Day",
+      "Gandhi Jayanti",
+      "Labour Day"
+    ],
+    "correctAnswer": 2,
+    "explanation": "2 October 1869, Gandhi birth; national holiday, International Non-Violence Day. Swachh Bharat links. For exams, Satyagraha, Salt March.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 29,
+    "subject": "current-affairs",
+    "question": "When is World Photography Day?",
+    "options": [
+      "30 August",
+      "19 August",
+      "12 August",
+      "23 August"
+    ],
+    "correctAnswer": 1,
+    "explanation": "19 August celebrates photography art. Origin 1839 daguerreotype. For preparation, digital era impact; photojournalism in news.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 30,
+    "subject": "current-affairs",
+    "question": "What historical event is associated with 9 August 1945?",
+    "options": [
+      "Hiroshima Day",
+      "Quit India",
+      "Nagasaki Day",
+      "Partition"
+    ],
+    "correctAnswer": 2,
+    "explanation": "9 August 1945, atomic bomb on Nagasaki. Remembers victims, calls for nuclear ban. For exams, WWII Pacific theater; Potsdam Declaration.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 31,
+    "subject": "current-affairs",
+    "question": "When was the 2025 India-Pakistan ceasefire agreement reached?",
+    "options": [
+      "15 August",
+      "23 August",
+      "1 January",
+      "10 May"
+    ],
+    "correctAnswer": 3,
+    "explanation": "10 May 2025, ceasefire in 2025 India-Pakistan conflict. Three JeM militants killed 15 May. For preparation, LOC issues; UN resolutions on Kashmir.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 32,
+    "subject": "current-affairs",
+    "question": "What is observed on 29 August in India?",
+    "options": [
+      "Small Industry Day",
+      "World Mosquito Day",
+      "National Sports Day",
+      "Women's Equality Day"
+    ],
+    "correctAnswer": 2,
+    "explanation": "29 August, Major Dhyan Chand birth, hockey legend. Awards like Arjuna given. For exams, Khel Ratna renamed after him.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 33,
+    "subject": "current-affairs",
+    "question": "When is World Humanitarian Day?",
+    "options": [
+      "23 August",
+      "19 August",
+      "20 August",
+      "12 August"
+    ],
+    "correctAnswer": 1,
+    "explanation": "19 August honors humanitarian workers. 2003 Baghdad bombing. For preparation, UN OCHA; India aid in disasters.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 34,
+    "subject": "current-affairs",
+    "question": "What event happened on 5 August 2019 in India?",
+    "options": [
+      "GST launch",
+      "Demonetization",
+      "Article 370 abrogation",
+      "CAA passage"
+    ],
+    "correctAnswer": 2,
+    "explanation": "5 August 2019, Article 370 revoked, J&K reorganized into UTs. Ladakh separate. For exams, special status history; 370 temporary provision.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 35,
+    "subject": "current-affairs",
+    "question": "When is International Day of the World’s Indigenous Peoples?",
+    "options": [
+      "12 August",
+      "19 August",
+      "23 August",
+      "9 August"
+    ],
+    "correctAnswer": 3,
+    "explanation": "9 August, UN 1994, rights of indigenous. India tribes like Adivasis. For preparation, ILO Convention 169; STs in Constitution.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 36,
+    "subject": "current-affairs",
+    "question": "What is the date of the Dandi March start?",
+    "options": [
+      "8 August 1942",
+      "26 January 1930",
+      "12 March 1930",
+      "15 August 1947"
+    ],
+    "correctAnswer": 2,
+    "explanation": "12 March 1930, Gandhi's Salt March against salt tax, 24 days to Dandi. Sparked Civil Disobedience. For exams, 390 km; 78 followers.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 37,
+    "subject": "current-affairs",
+    "question": "When is Sadbhavna Diwas observed?",
+    "options": [
+      "15 August",
+      "2 October",
+      "20 August",
+      "5 September"
+    ],
+    "correctAnswer": 2,
+    "explanation": "20 August, Rajiv Gandhi birth 1944. Promotes harmony. For preparation, youngest PM; assassination 1991.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 38,
+    "subject": "current-affairs",
+    "question": "What major event occurred in February 2025 in Prayagraj?",
+    "options": [
+      "Lok Sabha elections",
+      "Space Day celebration",
+      "Stampede at Maha Kumbh",
+      "IPL final"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Stampede at Maha Kumbh in Prayagraj, 30 deaths, 60 injuries. Judicial probe. Maha Kumbh Jan-Feb 2025. For exams, Kumbh every 12 years; religious significance.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 39,
+    "subject": "current-affairs",
+    "question": "When is Women's Equality Day?",
+    "options": [
+      "19 August",
+      "26 August",
+      "8 March",
+      "12 August"
+    ],
+    "correctAnswer": 1,
+    "explanation": "26 August, US 19th Amendment 1920, women's suffrage. Global gender equality. For preparation, International Women's Day 8 March.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 40,
+    "subject": "current-affairs",
+    "question": "What is the date of the Jallianwala Bagh massacre?",
+    "options": [
+      "26 January 1930",
+      "8 August 1942",
+      "13 April 1919",
+      "2 October 1869"
+    ],
+    "correctAnswer": 2,
+    "explanation": "13 April 1919, General Dyer fired on crowd in Amritsar, 379+ deaths. Led to Non-Cooperation. For exams, Rowlatt Act protest; Baisakhi day.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 41,
+    "subject": "current-affairs",
+    "question": "Which major national news event occurred in India in August 2025 regarding space?",
+    "options": [
+      "Fisheries surge announcement",
+      "Airspace closure extension",
+      "National Space Day celebration",
+      "Flash floods in Chamoli"
+    ],
+    "correctAnswer": 2,
+    "explanation": "India celebrated National Space Day on 23 August 2025, PM Modi lauded youth, scientists, reforms. Fisheries surged 104% decade, but space day key. For preparation, Chandrayaan-3 success 2023; ISRO budget increase.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 42,
+    "subject": "current-affairs",
+    "question": "What was a key international news event in 2025 involving Gaza?",
+    "options": [
+      "Ukraine missile attack",
+      "Myanmar rebels advance",
+      "Israeli strikes killing 25",
+      "US tariff on India"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Israeli strikes around Gaza killed 25, famine pressure. Ongoing conflict. For exams, Middle East geopolitics; India position on two-state solution.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 43,
+    "subject": "current-affairs",
+    "question": "In national news, what did PM Modi urge on National Space Day 2025?",
+    "options": [
+      "25% tariff on India",
+      "Aid trucks in Gaza",
+      "Private sector to launch 50 rockets yearly",
+      "Suspend postal services to US"
+    ],
+    "correctAnswer": 2,
+    "explanation": "PM Modi urged private sector, startups for 50 rockets/year vision. Space reforms. For preparation, xAI Grok, but focus ISRO-private partnerships like Skyroot.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 44,
+    "subject": "current-affairs",
+    "question": "What international event involved 900 Indian sailors in 2024?",
+    "options": [
+      "Ukraine drone attack",
+      "Gaza famine warning",
+      "Abandoned on ships worldwide",
+      "Trump tariff announcement"
+    ],
+    "correctAnswer": 2,
+    "explanation": "900 Indian sailors abandoned on ships 2024, maritime issues. For exams, India seafarer hub; ILO conventions.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 45,
+    "subject": "current-affairs",
+    "question": "Which national development was highlighted in India's fisheries sector in 2025?",
+    "options": [
+      "Space Day celebration",
+      "Airplane hailstorm landing",
+      "104% surge to 195 lakh tonnes",
+      "GDP growth 6.4%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Fisheries surged 104% decade to 195 lakh tonnes, PMMSY, tech. For preparation, Blue Revolution; export potential.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 46,
+    "subject": "current-affairs",
+    "question": "What was a major international news in 2025 about Myanmar?",
+    "options": [
+      "Gaza starvation crisis",
+      "Ukraine missile kills 1",
+      "Rebels advance on western frontier",
+      "Trump 25% tariff on India"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Myanmar rebels advance, China, India watch. Civil war post-2021 coup. For exams, Rohingya crisis; India border security.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 47,
+    "subject": "current-affairs",
+    "question": "In national news, what did India extend till September 24, 2025?",
+    "options": [
+      "Tariff on India",
+      "Aid to Gaza",
+      "Airspace closure for Pakistan planes",
+      "Postal services suspension to US"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Airspace closure for Pakistan planes extended. Post-2019 Pulwama. For preparation, aviation routes; DGCA role.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 48,
+    "subject": "current-affairs",
+    "question": "What was announced by Donald Trump regarding India in 2025?",
+    "options": [
+      "Famine in Gaza",
+      "Drone attack on Ukraine",
+      "25% tariff plus penalty from Aug 1",
+      "Abandoned sailors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trump announced 25% tariff on India from Aug 1, trade war. For exams, US-India trade; steel tariffs history.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 49,
+    "subject": "current-affairs",
+    "question": "Which national event involved flash floods in 2025?",
+    "options": [
+      "Ukraine attack",
+      "Chamoli floods",
+      "Gaza strikes",
+      "Myanmar frontier"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Flash floods in Chamoli, Uttarakhand. Climate change impact. For preparation, disaster management; NDRF role.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 50,
+    "subject": "current-affairs",
+    "question": "What international report warned of Gaza famine in 2025?",
+    "options": [
+      "HRW World Report",
+      "IMF outlook",
+      "UN-backed report",
+      "WHO-WMO warning"
+    ],
+    "correctAnswer": 2,
+    "explanation": "UN-backed report on Gaza starvation, aid trucks idle. Humanitarian crisis. For exams, Israel-Palestine; India aid.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 51,
+    "subject": "current-affairs",
+    "question": "In 2025, what did HRW report about India?",
+    "options": [
+      "Space Day celebration",
+      "Fisheries surge",
+      "Authorities continued discrimination",
+      "GDP growth 6.5%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "HRW World Report 2025: Modi third term, continued discrimination. For preparation, human rights; CAA, NRC debates.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 52,
+    "subject": "current-affairs",
+    "question": "What national infrastructure project was inaugurated by PM Modi in 2025?",
+    "options": [
+      "Airspace closure",
+      "Postal suspension",
+      "Two major National Highway projects worth Rs.11,000 crore",
+      "Tariff announcement"
+    ],
+    "correctAnswer": 2,
+    "explanation": "PM Modi inaugurated NH projects Rs.11,000 crore, 17 Aug 2025. Connectivity boost. For exams, NHAI; Bharatmala scheme.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 53,
+    "subject": "current-affairs",
+    "question": "Which international event involved Russian drone attack on Ukraine in 2025?",
+    "options": [
+      "Myanmar frontier",
+      " kills 1, injures 15",
+      "Gaza strikes",
+      "Ukraine missiles"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Russian attack on Ukraine 21 Aug 2025, 1 killed, 15 injured. Ongoing war. For exams, India neutral stance; BRICS.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 54,
+    "subject": "current-affairs",
+    "question": "What was a key national news about Kashmir in 2025?",
+    "options": [
+      "Famine warning",
+      "Drone attack",
+      "World's highest railway bridge opens",
+      "Tariff on India"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Highest railway bridge in conflict-hit Kashmir opened. Chenab bridge. For preparation, infrastructure in J&K post-370.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 55,
+    "subject": "current-affairs",
+    "question": "In international news, what did UN agencies warn in 2025?",
+    "options": [
+      "Ukraine attack",
+      "Myanmar frontier",
+      "Rising heat stress for workers",
+      "Gaza famine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "UN warned rising heat stress risks worldwide, 22 Aug 2025. Climate impact. For exams, ILO reports; India heatwaves.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 56,
+    "subject": "current-affairs",
+    "question": "What national political event happened in June 2024 but relevant for 2025?",
+    "options": [
+      "Trump tariff",
+      "Gaza strikes",
+      "Modi third term",
+      "Ukraine missiles"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Modi BJP won third term June 2024. Continued policies. For preparation, NDA coalition; opposition INDIA bloc.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 57,
+    "subject": "current-affairs",
+    "question": "Which international trade issue affected India in 2025?",
+    "options": [
+      "Myanmar rebels",
+      "Ukraine war",
+      "Trump's 25% tariff",
+      "Gaza aid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trump imposed 25% tariff on India, 9 Aug 2025. Refineries focus. For exams, US-India trade deficit; WTO disputes.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 58,
+    "subject": "current-affairs",
+    "question": "What was a major national disaster in 2025?",
+    "options": [
+      "Drone attack",
+      "Tariff penalty",
+      "Avalanche killing 8",
+      "Gaza famine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Avalanche killed 8, rescue ended. Himalayan risks. For preparation, NDMA; climate change glaciers.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 59,
+    "subject": "current-affairs",
+    "question": "In international news, what was Trump's 2025 agenda?",
+    "options": [
+      "Ukraine missiles",
+      "Myanmar frontier",
+      "Evolving AI regulation, DEI die?",
+      "Gaza strikes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trump 2025 agenda: AI reg, DEI. Global impact. For exams, US policy shifts; India AI hub.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 60,
+    "subject": "current-affairs",
+    "question": "What national health event was first reported in 2025?",
+    "options": [
+      "Heat stress warning",
+      "Sailors abandoned",
+      "Human Metapneumovirus case",
+      "Gaza famine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "First HMPV case in 8-month-old. Respiratory virus. For preparation, ICMR; pandemics like COVID.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 61,
+    "subject": "current-affairs",
+    "question": "Which scheme was launched in 2023 to support artisans?",
+    "options": [
+      "PM Kisan Samman Nidhi",
+      "Amrit Bharat Station",
+      "PM Vishwakarma",
+      "PM eBus Seva"
+    ],
+    "correctAnswer": 2,
+    "explanation": "PM Vishwakarma 2023, MSME ministry, improves artisan products, integrates value chains. Skill training, loans. For exams, targets traditional crafts; part of Atmanirbhar Bharat.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 62,
+    "subject": "current-affairs",
+    "question": "What is the objective of Amrit Bharat Station Scheme?",
+    "options": [
+      "Provide free electricity",
+      "Support electric buses",
+      "Redevelop railway stations",
+      "Savings for women"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Amrit Bharat 2023, Railways, redevelops stations for passenger comfort, city centers. 1300+ stations. For preparation, Viksit Bharat; infra push Budget 2024.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 63,
+    "subject": "current-affairs",
+    "question": "Which scheme deploys 10,000 electric buses?",
+    "options": [
+      "One Nation One Subscription",
+      "PM eBus Seva",
+      "PM Vishwakarma",
+      "Mahila Samman Savings Certificate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "PM eBus Seva 2023, MoHUA, PPP model, reduces emissions. Urban mobility card. For exams, green transport; FAME extension.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 64,
+    "subject": "current-affairs",
+    "question": "What is PM Kisan Samman Nidhi?",
+    "options": [
+      "Station redevelopment",
+      "Electric buses",
+      "Income support for farmers",
+      "Digital library"
+    ],
+    "correctAnswer": 2,
+    "explanation": "PM Kisan, Agriculture, Rs.6000/year to small farmers. DBT. For preparation, 11 crore beneficiaries; linked Aadhaar.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 65,
+    "subject": "current-affairs",
+    "question": "Which scheme provides free electricity up to 300 units?",
+    "options": [
+      "PM eBus Seva",
+      "Amrit Bharat Station",
+      "PM Surya Ghar Muft Bijli Yojana",
+      "One Nation One Subscription"
+    ],
+    "correctAnswer": 2,
+    "explanation": "PM Surya Ghar 2024, rooftop solar, 1 crore households. Subsidy. For exams, renewable energy; 1 GW target.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 66,
+    "subject": "current-affairs",
+    "question": "What is the goal of One Nation One Subscription?",
+    "options": [
+      "Artisan support",
+      "Bus deployment",
+      "Digital library access",
+      "Station redevelopment"
+    ],
+    "correctAnswer": 2,
+    "explanation": "One Nation One Subscription 2025, MoE, institutional access to global research. Education boost. For preparation, NEP 2020; research funding.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 67,
+    "subject": "current-affairs",
+    "question": "Which scheme is for affordable housing?",
+    "options": [
+      "Stand-Up India",
+      "PMAY-G",
+      "PM Kisan",
+      "FAME India"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Pradhan Mantri Awaas Yojana – Gramin, rural housing. 2.95 crore houses. For exams, PMAY-U urban; Credit Linked Subsidy.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 68,
+    "subject": "current-affairs",
+    "question": "What does Ayushman Bharat provide?",
+    "options": [
+      "Solar power",
+      "Bus services",
+      "Health insurance",
+      "Farmer income"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ayushman Bharat, Rs.5 lakh/family health cover. 55 crore beneficiaries. For preparation, PMJAY; HWCs.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 69,
+    "subject": "current-affairs",
+    "question": "Which scheme is for crop insurance?",
+    "options": [
+      "Mahila Samman",
+      "PM Fasal Bima Yojana",
+      "PM Vishwakarma",
+      "PM eBus Seva"
+    ],
+    "correctAnswer": 1,
+    "explanation": "PMFBY, crop loss cover. Premium subsidy. For exams, Rabi/Kharif; weather-based.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 70,
+    "subject": "current-affairs",
+    "question": "What is Mahila Samman Savings Certificate?",
+    "options": [
+      "Station redevelopment",
+      "Electric buses",
+      "Financial support for women",
+      "Digital library"
+    ],
+    "correctAnswer": 2,
+    "explanation": "MSSC 2023, savings for women/girls. 7.5% interest. For preparation, gender empowerment; Budget 2023.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 71,
+    "subject": "current-affairs",
+    "question": "Who received the Order of the Star in 2025?",
+    "options": [
+      "Deepika Padukone",
+      "Kumar Mangalam Birla",
+      "Satwiksairaj Rankireddy",
+      "Narendra Modi"
+    ],
+    "correctAnswer": 3,
+    "explanation": "PM Modi received Order of the Star July 2025. International honors. For exams, Modi's 20+ foreign awards; diplomacy.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 72,
+    "subject": "current-affairs",
+    "question": "Which award did Deepika Padukone win in 2025?",
+    "options": [
+      "Mental Health Award",
+      "USISPF Global Leadership",
+      "Hollywood Walk of Fame",
+      "PEN Pinter Prize"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Deepika Padukone Hollywood Walk of Fame 2025. Global recognition. For preparation, Bollywood international; mental health advocate.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 73,
+    "subject": "current-affairs",
+    "question": "Who won the USISPF Global Leadership Award in 2025?",
+    "options": [
+      "Leila Aboulela",
+      "Kumar Mangalam Birla",
+      "Narendra Modi",
+      "David Beckham"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kumar Mangalam Birla, June 2025. Business leadership. For exams, Aditya Birla Group; India-US ties.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 74,
+    "subject": "current-affairs",
+    "question": "Which prize did Leila Aboulela receive in 2025?",
+    "options": [
+      "UN Population Award",
+      "Kathakali Award",
+      "PEN Pinter Prize",
+      "Knighthood Award"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Leila Aboulela PEN Pinter Prize, literature. Freedom expression. For preparation, Harold Pinter legacy; African writers.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 75,
+    "subject": "current-affairs",
+    "question": "Who was awarded the Bharat Ratna in 2024?",
+    "options": [
+      "Padma Vibhushan",
+      "Arjuna Award",
+      "Karpoori Thakur",
+      "Nobel Prize"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Karpoori Thakur posthumous Bharat Ratna 2024. Social justice. For exams, highest civilian; 5 in 2024 including Advani.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 76,
+    "subject": "current-affairs",
+    "question": "Which city won Cleanest City (Million+) in 2025?",
+    "options": [
+      "Indore",
+      "Prayagraj",
+      "Ahmedabad",
+      "Secunderabad"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ahmedabad Cleanest City Swachh Survekshan 2025. Urban development. For preparation, SBM; Indore multiple winner.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 77,
+    "subject": "current-affairs",
+    "question": "Who received the Dostoevsky Star Award in 2025?",
+    "options": [
+      "Leena Nair",
+      "V Narayanan",
+      "Javed Akhtar",
+      "David Beckham"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Javed Akhtar Dostoevsky Star. Literary. For preparation, lyrics, scripts; Sahitya Akademi.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 78,
+    "subject": "current-affairs",
+    "question": "Which award did Anahat Singh win in 2025?",
+    "options": [
+      "GP Birla Award",
+      "UN Population Award",
+      "PSA Women’s Young Player of the Season",
+      "Knighthood"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Anahat Singh PSA Young Player 2025. Squash. For preparation, junior champion; India sports rise.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 79,
+    "subject": "current-affairs",
+    "question": "Who won the Padma Awards 2025?",
+    "options": [
+      "Birla Leadership",
+      "Beckham Knighthood",
+      "139 individuals in art, science, public affairs",
+      "Modi Order of Republic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Padma 2025 to 139 for exceptional work. Categories Vibhushan, Bhushan, Shri. For exams, announced Republic Day; civilians.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 80,
+    "subject": "current-affairs",
+    "question": "Which award did Leena Nair receive in 2025?",
+    "options": [
+      "Food Planet Prize",
+      "Sansad Ratna",
+      "Commander of the Order of the British Empire",
+      "GP Birla"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Leena Nair CBE 2025. Chanel CEO. For preparation, Indian diaspora success; gender leadership.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 81,
+    "subject": "current-affairs",
+    "question": "Who wrote 'Onyx Storm' published in 2025?",
+    "options": [
+      "Emily Henry",
+      "Freida McFadden",
+      "Taylor Jenkins Reid",
+      "Rebecca Yarros"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Rebecca Yarros 'Onyx Storm', fantasy Basgiath War College. Empyrean series. For preparation, popular fantasy; dragon riders theme.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 82,
+    "subject": "current-affairs",
+    "question": "Which book is 'Sunrise on the Reaping' from 2025?",
+    "options": [
+      "Freida McFadden",
+      "Emily Henry",
+      "Suzanne Collins",
+      "Clare Leslie Hall"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Suzanne Collins 'Sunrise on the Reaping', Hunger Games prequel, Haymitch. Dystopian. For exams, series themes power, survival.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 83,
+    "subject": "current-affairs",
+    "question": "Who authored 'Great Big Beautiful Life' in 2025?",
+    "options": [
+      "Freida McFadden",
+      "Carley Fortune",
+      "Emily Henry",
+      "Taylor Jenkins Reid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Emily Henry 'Great Big Beautiful Life', romance Alice, Hayden biography. For preparation, rom-com; beach reads.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 84,
+    "subject": "current-affairs",
+    "question": "Which 2025 book is 'The Crash' by?",
+    "options": [
+      "Suzanne Collins",
+      "Emily Henry",
+      "Freida McFadden",
+      "Clare Leslie Hall"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Freida McFadden 'The Crash', thriller pregnant Tegan blizzard. Suspense. For preparation, psychological thrillers; bestseller.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 85,
+    "subject": "current-affairs",
+    "question": "Who wrote 'Atmosphere' in 2025?",
+    "options": [
+      "Emily Henry",
+      "Freida McFadden",
+      "Taylor Jenkins Reid",
+      "Abby Jimenez"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Taylor Jenkins Reid 'Atmosphere', historical Joan NASA shuttle. Romance, ambition. For preparation, 'Daisy Jones' author.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 86,
+    "subject": "current-affairs",
+    "question": "Which book is 'Say You'll Remember Me' from 2025?",
+    "options": [
+      "Taylor Jenkins Reid",
+      "Freida McFadden",
+      "Abby Jimenez",
+      "Carley Fortune"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Abby Jimenez 'Say You'll Remember Me', romance Samantha, Xavier. Memory, love. For preparation, contemporary romance.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 87,
+    "subject": "current-affairs",
+    "question": "Who authored 'Deep End' in 2025?",
+    "options": [
+      "Emily Henry",
+      "Freida McFadden",
+      "Ali Hazelwood",
+      "Abby Jimenez"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ali Hazelwood 'Deep End', romance Scarlett, Lukas Olympics. Sports theme. For preparation, STEM romance.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 88,
+    "subject": "current-affairs",
+    "question": "Which 2025 thriller is 'The Tenant'?",
+    "options": [
+      "Ali Hazelwood",
+      "Clare Leslie Hall",
+      "Freida McFadden",
+      "Suzanne Collins"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Freida McFadden 'The Tenant', suspense Blake, Whitney secrets. Revenge plot. For preparation, twist endings.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 89,
+    "subject": "current-affairs",
+    "question": "Who wrote 'One Golden Summer' in 2025?",
+    "options": [
+      "Emily Henry",
+      "Taylor Jenkins Reid",
+      "Carley Fortune",
+      "Freida McFadden"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Carley Fortune 'One Golden Summer', romance Alice, Charlie lake. Rekindled love. For preparation, summer reads.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 90,
+    "subject": "current-affairs",
+    "question": "Which book is 'Broken Country' from 2025?",
+    "options": [
+      "Abby Jimenez",
+      "Ali Hazelwood",
+      "Clare Leslie Hall",
+      "Carley Fortune"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Clare Leslie Hall 'Broken Country', drama Beth, Gabriel past. Secrets, jealousy. For preparation, literary fiction.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 91,
+    "subject": "current-affairs",
+    "question": "Who won the IPL 2025 Final?",
+    "options": [
+      "Mumbai Indians",
+      "Chennai Super Kings",
+      "Kolkata Knight Riders",
+      "Royal Challengers Bengaluru"
+    ],
+    "correctAnswer": 3,
+    "explanation": "RCB won maiden IPL title June 2025. Defeated opponents. For preparation, IPL history; Virat Kohli association.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 92,
+    "subject": "current-affairs",
+    "question": "Which team won the Pro Kabaddi League 2024?",
+    "options": [
+      "Puneri Paltan",
+      "Bengal Warriors",
+      "Haryana Steelers",
+      "Jaipur Pink Panthers"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Haryana Steelers won PKL 2024 Pune. Kabaddi growth. For exams, Mashal Sports; India national sport.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 93,
+    "subject": "current-affairs",
+    "question": "Who won the World Chess Championship in 2024?",
+    "options": [
+      "Ian Nepomniachtchi",
+      "Ding Liren",
+      "Gukesh D",
+      "Magnus Carlsen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Gukesh D youngest champion Singapore 2024. India chess hub. For preparation, Viswanathan Anand mentor.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 94,
+    "subject": "current-affairs",
+    "question": "Which country won the Davis Cup 2024?",
+    "options": [
+      "Spain",
+      "USA",
+      "Italy",
+      "Australia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Italy Davis Cup 2024 Spain. Tennis team event. For exams, India performance; Billie Jean King Cup women.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 95,
+    "subject": "current-affairs",
+    "question": "Who won the ICC Women's T20 World Cup 2024?",
+    "options": [
+      "India",
+      "England",
+      "New Zealand",
+      "Australia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "New Zealand women's T20 WC Dubai 2024. First title. For preparation, Harmanpreet Kaur India captain.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 96,
+    "subject": "current-affairs",
+    "question": "Which team won the T20 World Cup 2024?",
+    "options": [
+      "South Africa",
+      "Australia",
+      "India",
+      "England"
+    ],
+    "correctAnswer": 2,
+    "explanation": "India T20 WC Barbados June 2024. Rohit Sharma captain. For exams, undefeated; Suryakumar catch.",
+    "difficulty": "easy"
+  },
+  {
+    "level": 97,
+    "subject": "current-affairs",
+    "question": "Who won the UEFA European Football Championship 2024?",
+    "options": [
+      "France",
+      "Germany",
+      "Spain",
+      "England"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Spain Euro 2024 Berlin. Fourth title. For preparation, Euros every 4 years; India football AIFF.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 98,
+    "subject": "current-affairs",
+    "question": "Which personality won gold in Paris Paralympics 2024 archery?",
+    "options": [
+      "Manu Bhaker",
+      "Avani Lekhara",
+      "Harvinder Singh",
+      "Neeraj Chopra"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Harvinder Singh gold archery Paris Paralympics 2024. First Indian. For exams, India 29 medals.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 99,
+    "subject": "current-affairs",
+    "question": "Who won the US Open Men’s Singles 2024?",
+    "options": [
+      "Carlos Alcaraz",
+      "Rafael Nadal",
+      "Jannik Sinner",
+      "Novak Djokovic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Jannik Sinner US Open 2024 New York. Italian first. For preparation, Grand Slams; Sinner doping case.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 100,
+    "subject": "current-affairs",
+    "question": "Which country won the Copa América 2024?",
+    "options": [
+      "Brazil",
+      "Colombia",
+      "Argentina",
+      "Uruguay"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Argentina Copa 2024 Miami. Messi. For exams, South America tournament; FIFA links.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 101,
+    "subject": "current-affairs",
+    "question": "What is India's real GDP growth estimate for FY25?",
+    "options": [
+      "7.3%",
+      "6.7%",
+      "4.9%",
+      "6.4%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Economic Survey 2024-25 estimates 6.4% real GDP growth FY25, agriculture, services drive. For preparation, GVA 6.4%; IMF 6.5%.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 102,
+    "subject": "current-affairs",
+    "question": "What is the inflation rate for Apr-Dec FY25?",
+    "options": [
+      "6.4%",
+      "8.4%",
+      "4.9%",
+      "3.2%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Retail inflation 4.9% Apr-Dec FY25, down from 5.4%. Food 8.4%. For exams, RBI target 4%; CPI components.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 103,
+    "subject": "current-affairs",
+    "question": "Which financial scheme has capex of Rs.11.11 lakh crore in Budget 2024-25?",
+    "options": [
+      "Mudra loan",
+      "Union Budget capex",
+      "PLI scheme",
+      "PM Surya Ghar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Budget 2024-25 capex Rs.11.11 lakh crore, 3.4% GDP. Infra push. For preparation, fiscal deficit 4.9%.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 104,
+    "subject": "current-affairs",
+    "question": "What is the unemployment rate in India for 2023-24?",
+    "options": [
+      "41.7%",
+      "6.4%",
+      "3.2%",
+      "4.9%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Unemployment 3.2% 2023-24, female LFPR 41.7%. PLFS data. For exams, formalization; EPFO additions.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 105,
+    "subject": "current-affairs",
+    "question": "Which emerging technology for 2025 involves energy storage in structures?",
+    "options": [
+      "AI-Generated Content Watermarking",
+      "Osmotic Power",
+      "Structural Battery Composites",
+      "Engineered Living Therapeutics"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Structural Battery Composites integrate storage in materials. WEF top 10. For preparation, EV applications; sustainability.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 106,
+    "subject": "current-affairs",
+    "question": "What is the projected GDP for India by FY28?",
+    "options": [
+      "$6.307 trillion",
+      "$5 trillion",
+      "6.4%",
+      "USD 640.3B"
+    ],
+    "correctAnswer": 1,
+    "explanation": "IMF projects $5T by FY28. Viksit Bharat. For exams, 8% growth needed; current $3.5T.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 107,
+    "subject": "current-affairs",
+    "question": "Which scheme targets 1 crore youth internships?",
+    "options": [
+      "Mudra",
+      "PM Internship Scheme",
+      "PLI",
+      "PM Kisan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "PMIS internships 1 crore youth. Skill development. For preparation, Budget 2024; CSR funding.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 108,
+    "subject": "current-affairs",
+    "question": "What is a top tech trend for 2025?",
+    "options": [
+      "Quantum computing",
+      "AR/VR integration",
+      "Agentic AI",
+      "6G connectivity"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Agentic AI autonomous decisions. Simplilearn trends. For preparation, ethics; India AI mission.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 109,
+    "subject": "current-affairs",
+    "question": "What is the CAD for Q2 FY25?",
+    "options": [
+      "4.9%",
+      "3.2%",
+      "1.2% GDP",
+      "6.4%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CAD 1.2% GDP Q2 FY25. Exports boost. For exams, forex reserves $640B.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 110,
+    "subject": "current-affairs",
+    "question": "Which technology generates power from salt concentration?",
+    "options": [
+      "Structural Battery",
+      "AI Watermarking",
+      "Osmotic Power",
+      "Living Therapeutics"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Osmotic Power from freshwater-seawater. WEF 2025. For preparation, renewable; Norway pilots.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 111,
+    "subject": "current-affairs",
+    "question": "What major event happened in January 2025 in Uttar Pradesh?",
+    "options": [
+      "Maha Kumbh started",
+      "Avalanche killed 8",
+      "Man killed mother and sisters",
+      "IAF crash"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Man in UP killed family for 'honour'. Social issue. For preparation, gender violence; NCRB data.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 112,
+    "subject": "current-affairs",
+    "question": "Which policy was announced in Union Budget 2025 for housing?",
+    "options": [
+      "Capex Rs.11.11 lakh crore",
+      "PLI for electronics",
+      "SWAMIH Fund 2 Rs.15,000 crore",
+      "Mudra limit increase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "SWAMIH Fund 2 for affordable housing. Stressed projects. For preparation, PMAY extension.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 113,
+    "subject": "current-affairs",
+    "question": "What advancement is expected in AI for 2025?",
+    "options": [
+      "Quantum Year",
+      "Osmotic power",
+      "90% notable models from industry",
+      "Heat stress risks"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Stanford AI Index: 90% AI models industry 2024, trend 2025. For preparation, academia research.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 114,
+    "subject": "current-affairs",
+    "question": "Who won Norway Chess 2025?",
+    "options": [
+      "Fabiano Caruana",
+      "Hikaru Nakamura",
+      "D Gukesh",
+      "Magnus Carlsen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Gukesh won Norway Chess 2025, defeated Carlsen. Stavanger. For preparation, post-world champ.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 115,
+    "subject": "current-affairs",
+    "question": "What is the focus of Technology and Innovation Report 2025?",
+    "options": [
+      "Quantum tech",
+      "AI trends",
+      "AI people-first, global cooperation",
+      "Heat stress"
+    ],
+    "correctAnswer": 2,
+    "explanation": "UNCTAD report: AI shaped globally. Inclusivity. For preparation, UN IYQ 2025.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 116,
+    "subject": "current-affairs",
+    "question": "Which award did Varsha Deshpande win in 2025?",
+    "options": [
+      "PEN Pinter",
+      "Kathakali",
+      "UN Population Award",
+      "GP Birla"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Varsha Deshpande UN Population Award. Advocacy. For preparation, gender issues.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 117,
+    "subject": "current-affairs",
+    "question": "What was the key economic projection for FY26?",
+    "options": [
+      "4.9%",
+      "3.2%",
+      "6.5%",
+      "6.4%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "IMF 6.5% growth FY26. Private consumption. For exams, post-COVID recovery.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 118,
+    "subject": "current-affairs",
+    "question": "Who wrote 'The Idea of Democracy' in 2024?",
+    "options": [
+      "Vijayadevi",
+      "Bhuwan Ribhu",
+      "Sam Pitroda",
+      "Salman Rushdie"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sam Pitroda 'The Idea of Democracy'. Political. For preparation, Congress advisor.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 119,
+    "subject": "current-affairs",
+    "question": "Which sports event will be in 2025?",
+    "options": [
+      "ICC Champions Trophy",
+      "Ryder Cup",
+      "Women's Rugby World Cup",
+      "Super Bowl LIX"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Women's Rugby WC 2025 England. Major. For preparation, India rugby growth.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 120,
+    "subject": "current-affairs",
+    "question": "What static GK element is Gandhi Sagar?",
+    "options": [
+      "Capital",
+      "Currency",
+      "107th national park",
+      "Sanctuary"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Gandhi Sagar 107th park Madhya Pradesh 2025. Tiger. For preparation, conservation.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 121,
+    "subject": "current-affairs",
+    "question": "Which scheme is for urban challenge fund?",
+    "options": [
+      "PM eBus",
+      "MSSC",
+      "Cities as Growth Hubs Rs.1 lakh crore",
+      "PM Vishwakarma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Budget 2025 Urban Challenge Fund Rs.1 lakh crore. Development. For preparation, Smart Cities.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 122,
+    "subject": "current-affairs",
+    "question": "What is a 2025 tech prediction?",
+    "options": [
+      "Quantum year",
+      "Osmotic power",
+      "AI, robotics transform industries",
+      "Living therapeutics"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Forbes: AI, robotics shape 2025. Economy disrupt. For preparation, jobs impact.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 123,
+    "subject": "current-affairs",
+    "question": "Who won Syed Mushtaq Ali Trophy 2024?",
+    "options": [
+      "New Zealand",
+      "Italy",
+      "Mumbai",
+      "Haryana"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mumbai Syed Mushtaq Ali 2024 Bengaluru. Domestic cricket. For preparation, T20 format.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 124,
+    "subject": "current-affairs",
+    "question": "Which award for NitroCapt in 2025?",
+    "options": [
+      "Dostoevsky Star",
+      "PSA Player",
+      "Food Planet Prize",
+      "CBE"
+    ],
+    "correctAnswer": 2,
+    "explanation": "NitroCapt Food Planet Prize environment. Sustainability. For preparation, climate tech.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 125,
+    "subject": "current-affairs",
+    "question": "Which book by Salman Rushdie in 2024?",
+    "options": [
+      "Sunrise on the Reaping",
+      "Onyx Storm",
+      "Knife: Meditations After an Attempted Murder",
+      "The Idea of Democracy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Salman Rushdie 'Knife' post-attack. Memoir. For preparation, fatwa history.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 126,
+    "subject": "current-affairs",
+    "question": "What is the fisheries production in India?",
+    "options": [
+      "4.9% inflation",
+      "3.2% unemployment",
+      "195 lakh tonnes",
+      "6.4% GDP"
+    ],
+    "correctAnswer": 2,
+    "explanation": "195 lakh tonnes, 104% surge. PMMSY. For preparation, export $7B.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 127,
+    "subject": "current-affairs",
+    "question": "Which emerging tech is for biologically engineered treatments?",
+    "options": [
+      "Osmotic Power",
+      "Living Therapeutics",
+      "Engineered Living Therapeutics",
+      "Structural Battery"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Living therapeutics medical conditions. WEF 2025. For preparation, biotech; CRISPR.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 128,
+    "subject": "current-affairs",
+    "question": "What event in March 2025 involved Maoists?",
+    "options": [
+      "Avalanche",
+      "Blast",
+      "30 Naxalites killed",
+      "Stampede"
+    ],
+    "correctAnswer": 2,
+    "explanation": "30 Naxalites, 1 cop killed Chhattisgarh. Insurgency. For preparation, LWE; red corridor.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 129,
+    "subject": "current-affairs",
+    "question": "Which scheme is for credit guarantee to startups?",
+    "options": [
+      "PLI",
+      "PMAY",
+      "CGSS",
+      "PM Kisan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Credit Guarantee Scheme for Startups. Finance. For preparation, Startup India.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 130,
+    "subject": "current-affairs",
+    "question": "What is UN proclaimed for 2025?",
+    "options": [
+      "AI Year",
+      "Climate Year",
+      "International Year of Quantum Science",
+      "Space Year"
+    ],
+    "correctAnswer": 2,
+    "explanation": "IYQ 2025 quantum tech. For preparation, India quantum mission.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 131,
+    "subject": "current-affairs",
+    "question": "Who won the Champions Trophy 2025?",
+    "options": [
+      "Argentina",
+      "New Zealand",
+      "India third title",
+      "Spain"
+    ],
+    "correctAnswer": 2,
+    "explanation": "India Champions Trophy cricket 2025. ODI. For preparation, ICC events.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 132,
+    "subject": "current-affairs",
+    "question": "Which state won ODOP Gold in 2025?",
+    "options": [
+      "Telangana",
+      "Kerala",
+      "Andhra Pradesh",
+      "Uttar Pradesh"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Andhra Pradesh ODOP Gold states. Export promotion. For preparation, One District One Product.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 133,
+    "subject": "current-affairs",
+    "question": "What book by Vijayadevi in 2025?",
+    "options": [
+      "Sunrise",
+      "The Idea",
+      "Name not specified, but famous",
+      "Knife"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Vijayadevi book 2025. Details limited. For preparation, recent authors.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 134,
+    "subject": "current-affairs",
+    "question": "What is projected e-commerce exports by 2030?",
+    "options": [
+      "6.4% growth",
+      "195 lakh tonnes",
+      "$200-300 billion",
+      "$5 trillion GDP"
+    ],
+    "correctAnswer": 2,
+    "explanation": "E-commerce exports $200-300B by 2030. Growth. For preparation, Digital India.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 135,
+    "subject": "current-affairs",
+    "question": "Which tech is for AI content identification?",
+    "options": [
+      "Living Therapeutics",
+      "Battery Composites",
+      "AI-Generated Content Watermarking",
+      "Osmotic Power"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Watermarking for AI content. WEF 2025. For preparation, deepfakes.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 136,
+    "subject": "current-affairs",
+    "question": "What event in April 2025 involved heatwave?",
+    "options": [
+      "Avalanche",
+      "Blast",
+      "Extended heatwave tested limits",
+      "Stampede"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Heatwave survivability limits. Climate. For preparation, IMD alerts.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 137,
+    "subject": "current-affairs",
+    "question": "Which scheme is for Grameen Credit Score?",
+    "options": [
+      "One Nation",
+      "Budget 2025 reforms",
+      "PM Vishwakarma",
+      "PM eBus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Budget 2025 financial reforms Grameen Credit. Rural finance. For preparation, inclusion.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 138,
+    "subject": "current-affairs",
+    "question": "What is McKinsey trend for 2025?",
+    "options": [
+      "AI reg",
+      "Robotics, autonomous systems",
+      "Quantum",
+      "Robotics"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Robotics rise 2025. Industry change. For preparation, automation jobs.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 139,
+    "subject": "current-affairs",
+    "question": "Who won U-19 Asia Cup 2024?",
+    "options": [
+      "Pakistan",
+      "Afghanistan",
+      "Bangladesh",
+      "India"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bangladesh U-19 Asia Cup Dubai 2024. Youth cricket. For preparation, India runners-up.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 140,
+    "subject": "current-affairs",
+    "question": "Which award for Bhuwan Ribhu in 2025?",
+    "options": [
+      "PEN Pinter",
+      "Food Planet",
+      "Certificate of Elimination of Trachoma",
+      "UN Population"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bhuwan Ribhu trachoma elimination. Health. For preparation, WHO India.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 141,
+    "subject": "current-affairs",
+    "question": "What is female LFPR in 2023-24?",
+    "options": [
+      "6.4%",
+      "4.9%",
+      "41.7%",
+      "3.2%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Female LFPR 41.7%, rise. Empowerment. For exams, gender gap.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 142,
+    "subject": "current-affairs",
+    "question": "Which innovation for 2025 in biopharma?",
+    "options": [
+      "Healthcare",
+      "AI",
+      "Top biopharma innovations",
+      "Crop science"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Inpart top 25: biopharma. R&D. For preparation, vaccines.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 143,
+    "subject": "current-affairs",
+    "question": "What event in February 2025 in Manipur?",
+    "options": [
+      "Avalanche",
+      "Blast",
+      "CM Biren Singh resigned",
+      "Stampede"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Biren Singh resigned, President's rule. Ethnic conflict. For preparation, AFSPA.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 144,
+    "subject": "current-affairs",
+    "question": "Which scheme for rooftop solarisation?",
+    "options": [
+      "Amrit Bharat",
+      "eBus Seva",
+      "PM Surya Ghar",
+      "PM Vishwakarma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "PM Surya Ghar solar. Free power. For preparation, renewable target 500 GW.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 145,
+    "subject": "current-affairs",
+    "question": "What is Deloitte tech trend 2025?",
+    "options": [
+      "Quantum",
+      "Robotics",
+      "AI woven into life",
+      "AI reg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "AI fabric of life 2025. Ubiquitous. For preparation, ethics.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 146,
+    "subject": "current-affairs",
+    "question": "Who won Wimbledon 2024 men's singles?",
+    "options": [
+      "Max Verstappen",
+      "Lewis Hamilton",
+      "Carlos Alcaraz",
+      "Jannik Sinner"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Alcaraz Wimbledon 2024. Second title. For preparation, Grand Slam.",
+    "difficulty": "medium"
+  },
+  {
+    "level": 147,
+    "subject": "current-affairs",
+    "question": "Which award for 17 MPs in 2025?",
+    "options": [
+      "PEN Pinter",
+      "Food Planet",
+      "Sansad Ratna Awards",
+      "UN Population"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sansad Ratna 2025 to 17 MPs. Performance. For preparation, PRS initiative.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 148,
+    "subject": "current-affairs",
+    "question": "What is corporate profits to GDP in FY24?",
+    "options": [
+      "3.2%",
+      "4.9%",
+      "4.8%",
+      "6.4%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nifty 500 profits 4.8% GDP FY24. Growth. For exams, wage lag.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 149,
+    "subject": "current-affairs",
+    "question": "Which book by Sam Pitroda?",
+    "options": [
+      "Sunrise on the Reaping",
+      "Onyx Storm",
+      "The Idea of Democracy",
+      "Knife"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sam Pitroda 'The Idea of Democracy' 2024. Political discourse. For preparation, telecom revolution.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 150,
+    "subject": "current-affairs",
+    "question": "What is UNCTAD focus for 2025?",
+    "options": [
+      "Heat stress",
+      "Gaza famine",
+      "AI global cooperation",
+      "Quantum"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Technology Innovation Report 2025: AI people-first. Inclusivity. For preparation, developing countries.",
+    "difficulty": "hard"
+  },
+  {
+    "level": 151,
+    "subject": "current-affairs",
+    "question": "Which country hosted the 2024 Summer Olympics?",
+    "options": [
+      "USA",
+      "UK",
+      "France",
+      "Japan"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The 2024 Summer Olympics were held in Paris, France. This was the third time Paris has hosted the Summer Olympics, the previous times being in 1900 and 1924.",
+    "difficulty": "Easy"
+  },
+  {
+    "level": 152,
+    "subject": "current-affairs",
+    "question": "Who was appointed as the new CEO of Twitter (now X) in 2023?",
+    "options": [
+      "Elon Musk",
+      "Jack Dorsey",
+      "Linda Yaccarino",
+      "Parag Agrawal"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Linda Yaccarino was appointed as the new CEO of X (formerly Twitter) in June 2023. She previously worked at NBCUniversal as the head of advertising.",
+    "difficulty": "Easy"
+  },
+  {
+    "level": 153,
+    "subject": "current-affairs",
+    "question": "What is the name of the Indian mission to the Sun launched in 2023?",
+    "options": [
+      "Surya-1",
+      "Aditya-L1",
+      "Ravi-1",
+      "Bhaskar-1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Aditya-L1 is the first Indian space-based observatory to study the Sun. It was launched by the Indian Space Research Organisation (ISRO) in September 2023.",
+    "difficulty": "Easy"
+  },
+  {
+    "level": 154,
+    "subject": "current-affairs",
+    "question": "Which film won the 'Best Picture' award at the 96th Academy Awards in 2024?",
+    "options": [
+      "Barbie",
+      "Oppenheimer",
+      "Killers of the Flower Moon",
+      "Poor Things"
+    ],
+    "correctAnswer": "1",
+    "explanation": "'Oppenheimer', a biographical thriller directed by Christopher Nolan, won the Best Picture award at the 96th Academy Awards. The film is about J. Robert Oppenheimer, the theoretical physicist credited as the 'father of the atomic bomb.'",
+    "difficulty": "Easy"
+  },
+  {
+    "level": 155,
+    "subject": "current-affairs",
+    "question": "The 'Pradhan Mantri Jan Dhan Yojana' is a flagship scheme of the Indian government aimed at what?",
+    "options": [
+      "Providing housing for all",
+      "Promoting financial inclusion",
+      "Providing free healthcare",
+      "Promoting digital literacy"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The 'Pradhan Mantri Jan Dhan Yojana' (PMJDY) is a national mission for financial inclusion to ensure access to financial services, namely, banking/ savings & deposit accounts, remittance, credit, insurance, pension in an affordable manner.",
+    "difficulty": "Medium"
+  },
+  {
+    "level": 156,
+    "subject": "current-affairs",
+    "question": "Who is the author of the book 'Victory City'?",
+    "options": [
+      "Arundhati Roy",
+      "Salman Rushdie",
+      "Jhumpa Lahiri",
+      "Amitav Ghosh"
+    ],
+    "correctAnswer": "1",
+    "explanation": "'Victory City' is a 2023 novel by Salman Rushdie. The novel is an epic tale of a woman who creates a fictional city, Bisnaga, in 14th-century India.",
+    "difficulty": "Medium"
+  },
+  {
+    "level": 157,
+    "subject": "current-affairs",
+    "question": "Which country won the FIFA Women's World Cup in 2023?",
+    "options": [
+      "USA",
+      "England",
+      "Spain",
+      "Australia"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Spain won the 2023 FIFA Women's World Cup for the first time, defeating England 1-0 in the final. The tournament was co-hosted by Australia and New Zealand.",
+    "difficulty": "Medium"
+  },
+  {
+    "level": 158,
+    "subject": "current-affairs",
+    "question": "What is the primary objective of the 'Agnipath' scheme launched by the Indian government?",
+    "options": [
+      "To provide employment to youth in the corporate sector",
+      "To recruit soldiers into the Indian Armed Forces",
+      "To promote entrepreneurship among youth",
+      "To provide scholarships for higher education"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The Agnipath scheme is a new model for the recruitment of soldiers, sailors, and airmen into the Indian Armed Forces. The scheme is for a four-year period, after which a quarter of the recruits will be retained for regular service.",
+    "difficulty": "Medium"
+  },
+  {
+    "level": 159,
+    "subject": "current-affairs",
+    "question": "Where is the headquarters of the World Health Organization (WHO)?",
+    "options": [
+      "New York, USA",
+      "Geneva, Switzerland",
+      "Paris, France",
+      "Vienna, Austria"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The headquarters of the World Health Organization is located in Geneva, Switzerland. The WHO is a specialized agency of the United Nations responsible for international public health.",
+    "difficulty": "Medium"
+  },
+  {
+    "level": 160,
+    "subject": "current-affairs",
+    "question": "The 2023 Nobel Prize in Physiology or Medicine was awarded for what discovery?",
+    "options": [
+      "Discoveries concerning the genomes of extinct hominins and human evolution",
+      "For their discoveries of receptors for temperature and touch",
+      "For their discoveries concerning mRNA vaccines",
+      "For their discoveries of how cells sense and adapt to oxygen availability"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The Nobel Prize in Physiology or Medicine 2023 was awarded to Katalin Karikó and Drew Weissman for their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19.",
+    "difficulty": "Hard"
+  },
+  {
+    "level": 161,
+    "subject": "current-affairs",
+    "question": "Which of the following is NOT a member of the G7 group of countries?",
+    "options": [
+      "Canada",
+      "Italy",
+      "Russia",
+      "Japan"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The G7 (Group of Seven) is an intergovernmental political forum consisting of Canada, France, Germany, Italy, Japan, the United Kingdom, and the United States. Russia was a member of the G8 from 1997 to 2014, but was suspended after the annexation of Crimea.",
+    "difficulty": "Hard"
+  },
+  {
+    "level": 162,
+    "subject": "current-affairs",
+    "question": "The term 'FinFET' is often seen in the news in the context of what?",
+    "options": [
+      "Cryptocurrency",
+      "Semiconductor industry",
+      "5G technology",
+      "Artificial intelligence"
+    ],
+    "correctAnswer": "1",
+    "explanation": "FinFET (Fin Field-Effect Transistor) is a type of transistor design used in the manufacturing of modern processors and other semiconductor devices. It allows for smaller and more efficient chips.",
+    "difficulty": "Hard"
+  },
+  {
+    "level": 163,
+    "subject": "current-affairs",
+    "question": "What is the 'Great Green Wall' initiative?",
+    "options": [
+      "A project to build a wall along the US-Mexico border",
+      "An African-led movement to grow an 8,000km wall of trees across the entire width of the continent",
+      "A Chinese project to build a series of fortifications along its border with India",
+      "A project to create a network of marine protected areas in the Pacific Ocean"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The Great Green Wall is an ambitious African-led initiative that aims to restore the continent's degraded landscapes and transform millions of lives in one of the world's poorest regions, the Sahel. The project aims to combat desertification, climate change, and poverty.",
+    "difficulty": "Hard"
+  },
+  {
+    "level": 164,
+    "subject": "current-affairs",
+    "question": "The 'SITMEX' is a trilateral maritime exercise between which three countries?",
+    "options": [
+      "India, Sri Lanka, and Thailand",
+      "Singapore, India, and Thailand",
+      "India, Singapore, and Malaysia",
+      "India, Indonesia, and Singapore"
+    ],
+    "correctAnswer": "1",
+    "explanation": "SITMEX is the acronym for Singapore-India-Thailand Maritime Exercise. It is an annual trilateral naval exercise conducted by the navies of the three countries.",
+    "difficulty": "Hard"
+  },
+  {
+    "level": 165,
+    "subject": "current-affairs",
+    "question": "Who was awarded the 2023 Booker Prize?",
+    "options": [
+      "Shehan Karunatilaka for 'The Seven Moons of Maali Almeida'",
+      "Paul Lynch for 'Prophet Song'",
+      "Damon Galgut for 'The Promise'",
+      "Douglas Stuart for 'Shuggie Bain'"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The 2023 Booker Prize was awarded to Irish author Paul Lynch for his novel 'Prophet Song'. The novel tells the story of a family in a dystopian, futuristic Ireland.",
+    "difficulty": "Hard"
+  }
+]
